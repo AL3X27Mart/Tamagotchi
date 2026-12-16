@@ -1,1 +1,6 @@
 # Tamagotchi
+## Finalidad del proyecto
+
+Este proyecto es un Tamagotchi, una mascota virtual hecha en Java que se juega por consola. El usuario le pone nombre a su mascota, elige su aspecto (gato, perro, conejo o dragón) y debe cuidarla para mantenerla con vida, controlando su energía, su hambre, su felicidad y sus monedas. Para ello puede darle de comer (con comidas distintas según el animal), hacerla dormir, jugar con ella a los dados, a piedra, papel o tijera, a la pelota o a tirar de la cuerda, comprar comida en la tienda y consultar su estado en cualquier momento. Si la mascota es descuidada y alguno de sus valores llega a 0, muere y el jugador puede empezar de nuevo con una nueva.
+
+El objetivo principal del juego es practicar y demostrar el uso de las estructuras de control de Java (condicionales `if/else` y `switch`, bucles `while`, `do-while` y `for`, y sentencias de salto como `break`), además de organizar el código en clases: `Main` gestiona los menús y la interacción con el usuario, y `Mascota` guarda los datos y las acciones de la mascota mediante constructor, getters y métodos. De este modo se trabajan los criterios de evaluación 3.b, 3.c y 3.e de la actividad, creando un programa ejecutable, interactivo y fácil de ampliar con nuevas funciones.
